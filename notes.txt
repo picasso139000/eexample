@@ -1,0 +1,28 @@
+Bootstrap5 => Practical
+
+    Components المكونات الجاهزة
+    Responsive متجاوبة علي مختلف الشاشات
+    Fast and Clean منظم و تقدر تعمل مشروع بسهولة و سرعه
+
+HTML,CSS =>>> 1 Month
+Bootstrap =>>> 1 Week
+
+---- Bootstrap ----
+    1- Install 
+        - Download =>> Offline
+        - CDN =>> Online ( the Best )
+    2- Button Component => docs => Components => Buttons
+    3- Edit Bootstrap
+    4- Card Component
+    5- 
+
+
+
+
+utilities
+    container-fluid => Full Width
+    container => Part of Page
+    
+
+
+    Bootstrap is => HTML , CSS
